@@ -1,0 +1,42 @@
+{
+  "database_sha256": "564fa42c71e98826a7f9d7eb8d04885d67ddd21c0f6fcf0d9c9b12e4c365b8a6",
+  "database_bytes": 20227628,
+  "database_records": 137773,
+  "men_records": 116320,
+  "women_records": 21453,
+  "static_html_pages": 263,
+  "static_player_profiles": 250,
+  "profiles_with_scouting_breakdown": 250,
+  "guide_articles": 7,
+  "guide_word_counts": {
+    "attribute-priorities-by-position": 1580,
+    "build-a-balanced-squad": 1194,
+    "choose-a-tactic-for-your-squad": 1185,
+    "find-wonderkids-beyond-pa": 1242,
+    "how-potential-ability-works": 1188,
+    "how-to-develop-a-wonderkid": 1433,
+    "use-the-player-database": 1075
+  },
+  "homepage_static_top50_cards": 50,
+  "homepage_static_database_cards": 18,
+  "homepage_static_stats_rows": 15,
+  "homepage_stylesheet_rules": {
+    "assets/home.css": {
+      "bytes": 23831,
+      "rules": 299,
+      "parse_errors": 0,
+      "duplicate_selectors_same_scope": 0
+    },
+    "assets/content.css": {
+      "bytes": 5248,
+      "rules": 73,
+      "parse_errors": 0,
+      "duplicate_selectors_same_scope": 0
+    }
+  },
+  "homepage_inline_style_blocks": 0,
+  "homepage_external_app_script": true,
+  "root_relative_html_links": 0,
+  "broken_local_html_links": 0,
+  "scouting_breakdowns_containing_injuryprone_as_strength": 0
+}
